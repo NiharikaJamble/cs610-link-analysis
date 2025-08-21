@@ -1,0 +1,70 @@
+NIHARIKA JAMBLE 6550
+
+I have reviewed the collaboration section of the syllabus, adhering to Document 3 and PRP.
+
+*************************************************************************************************************************************************************************************************
+
+// Compilation and Execution Instructions:
+-> Ensure the presence of Java on your system.
+-> Confirm the Java version with the following command:
+-> java -version
+
+// PageRank Algorithm:
+-> Compile the PageRank program using the following command:
+-> javac pgrk_6550.java
+-> Run the program with the specified arguments:
+-> java pgrk_6550 <iterations> <initialvalue> <filename.txt>
+
+// Example:
+    -> java -version
+    -> javac pgrk_6550.java
+    -> java pgrk_6550 10 0 samplegraph.txt
+
+// PageRank Algorithm Behavior:
+    -> Reads a directed graph from the specified file.
+    -> Executes the PageRank algorithm for the specified number of iterations.
+    -> Computes PageRank scores for each node after each iteration.
+    -> Outputs the execution start and end time and calculates total execution time in milliseconds.
+
+
+// HITS Algorithm:
+-> Compile the HITS program using the following command:
+-> javac hits_6550.java
+-> Run the program with the specified arguments:
+-> java hits_6550 <iterations> <initialvalue> <filename.txt>
+
+// Example:
+    -> java -version
+    -> javac pgrk_6550.java
+    -> java pgrk_6550 10 0 samplegraph.txt
+
+// PageRank Algorithm Behavior:
+    -> Reads a directed graph from the specified file.
+    -> Executes the PageRank algorithm for the specified number of iterations.
+    -> Computes PageRank scores for each node after each iteration.
+    -> Outputs the execution start and end time and calculates total execution time in milliseconds.
+
+
+*************************************************************************************************************************************************************************************************
+
+// Bug Report:
+-> If the graph is not properly formatted, meaning if the number of edges does not match the actual count after reading the entire file, the algorithm throws an exception. The file should only contain integer values.
+-> In the HITS algorithm, when the initial value is set to 0, the authority and hub values result in 'NaN'.
+-> If either argument 0 or argument 1 is a fraction, the algorithm throws an exception.
+-> Certain conditions must be satisfied for the algorithm to proceed, including having exactly 3 arguments, ensuring the second argument falls within the range of -2 to 0 (inclusive), and verifying that the number of vertices (indicated by the first value in the text file) is non-negative. Failure to meet these criteria results in the algorithm terminating defensively.
+-> Both algorithms lack logic to handle graphs with a vertex upper bound of 1,000,000.
+-> The file name must exactly match the saved file name.
+-> The graph is expected to have only non-negative values for both vertices and edges.
+-> The algorithms have been tested on small and large graphs (< 15 vertices). However, they have not been tested on very large graphs (vertices > 20).
+
+
+
+
+*************************************************************************************************************************************************************************************************
+
+// Additional Information:
+-> These programs were compiled and tested with jdk1.8.0_151
+-> The PageRank algorithm reads a graph from a specified file, performs the PageRank algorithm for a given number of iterations, and displays PageRank scores.
+-> The HITS algorithm reads a graph from a specified file, performs the HITS algorithm for a given number of iterations, and displays authority and hub scores.
+
+*************************************************************************************************************************************************************************************************
